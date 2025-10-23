@@ -1,9 +1,14 @@
 
 Orden de archivos
+
 /app > páginas
+
 /src > código reutilizable
+
 /src/components > Components de React
+
 /src/lib > Funciones y helpers
+
 
 
 
