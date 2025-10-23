@@ -1,3 +1,13 @@
+
+Orden de archivos
+/app > páginas
+/src > código reutilizable
+/src/components > Components de React
+/src/lib > Funciones y helpers
+
+
+
+# TEMPLATE NEXT.JS
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
