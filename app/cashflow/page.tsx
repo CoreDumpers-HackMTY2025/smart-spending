@@ -1,5 +1,6 @@
 'use client'
 
+import Navbar from "@/src/components/navbar"
 import { Menu, DollarSign, Home, Star, Plus, ChevronDown, TrendingUp, TrendingDown } from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
@@ -289,32 +290,7 @@ export default function CashFlowMenu() {
       </main>
 
       {/* Bottom Navigation */}
-      <nav className="fixed bottom-0 left-0 right-0 bg-white h-20 flex items-center justify-around border-t-2 border-border shadow-lg">
-        <Link
-          href="/cashflow"
-          className="flex flex-col items-center justify-center gap-1 text-[#E31E24] hover:opacity-80 transition-opacity"
-        >
-          <DollarSign className="w-8 h-8" strokeWidth={1.5} />
-        </Link>
-
-        <div className="h-16 w-px bg-border" />
-
-        <Link
-          href="/inicio"
-          className="flex flex-col items-center justify-center gap-1 text-[#E31E24] hover:opacity-80 transition-opacity"
-        >
-          <Home className="w-9 h-9" strokeWidth={1.5} />
-        </Link>
-
-        <div className="h-16 w-px bg-border" />
-
-        <Link
-          href="/sugerencias"
-          className="flex flex-col items-center justify-center gap-1 text-[#E31E24] hover:opacity-80 transition-opacity"
-        >
-          <Star className="w-8 h-8" strokeWidth={1.5} fill="#E31E24" />
-        </Link>
-      </nav>
+      <Navbar/>
     </div>
   )
 }

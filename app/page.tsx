@@ -4,6 +4,7 @@ import { useState } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { Menu, Search, ChevronRight, ChevronLeft, DollarSign, Home, Star, Plus } from "lucide-react"
+import Navbar from "@/src/components/navbar"
 
 export default function InicioDashboard() {
   const [currentRecommendation, setCurrentRecommendation] = useState(0)
@@ -213,28 +214,7 @@ export default function InicioDashboard() {
       </div>
 
       {/* Bottom Navigation */}
-      <div className="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 shadow-lg">
-        <div className="flex items-center justify-around h-16">
-          <Link
-            href="/cashflow"
-            className="flex-1 flex items-center justify-center h-full hover:bg-gray-50 transition-colors border-r border-gray-200"
-          >
-            <DollarSign className="w-7 h-7 text-[#E31E24] stroke-[1.5]" />
-          </Link>
-          <Link
-            href="/inicio"
-            className="flex-1 flex items-center justify-center h-full hover:bg-gray-50 transition-colors border-r border-gray-200"
-          >
-            <Home className="w-8 h-8 text-[#E31E24] stroke-[1.5]" />
-          </Link>
-          <Link
-            href="/sugerencias"
-            className="flex-1 flex items-center justify-center h-full hover:bg-gray-50 transition-colors"
-          >
-            <Star className="w-7 h-7 text-[#E31E24] stroke-[1.5]" />
-          </Link>
-        </div>
-      </div>
+      <Navbar/>
     </div>
   )
 }
