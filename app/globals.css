@@ -133,3 +133,11 @@ body {
     @apply bg-background text-foreground;
   }
 }
+
+
+.navbar {
+  position: absolute;
+  bottom: 0px;
+
+  width: 100%;
+}
